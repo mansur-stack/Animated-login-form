@@ -1,6 +1,141 @@
 /*=============== GOOGLE FONTS ===============*/
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap");
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.login {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.login__bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url("./bg19.jpg");
+  background-size: cover;
+  background-position: center;
+  animation: changeBg 6s infinite;
+  z-index: -2;
+}
+
+/* qora soyali layer */
+.login::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+@keyframes changeBg {
+  50% {
+    background-image: url("./bg1.jpg");
+  }
+  50% {
+    background-image: url("./bg2.jpg");
+  }
+  50% {
+    background-image: url("./bg3.jpg");
+  }
+  50% {
+    background-image: url("./bg4.jpg");
+  }
+  50% {
+    background-image: url("./bg5.jpg");
+  }
+  50% {
+    background-image: url("./bg6.jpg");
+  }
+  50% {
+    background-image: url("./bg7.jpg");
+  }
+  28% {
+    background-image: url("./bg8.jpg");
+  }
+  32% {
+    background-image: url("./bg9.jpg");
+  }
+  36% {
+    background-image: url("./bg10.jpg");
+  }
+  40% {
+    background-image: url("./bg11.jpg");
+  }
+  44% {
+    background-image: url("./bg12.jpg");
+  }
+  50% {
+    background-image: url("./bg13.jpg");
+  }
+  50% {
+    background-image: url("./bg14.jpg");
+  }
+  50% {
+    background-image: url("./bg15.jpg");
+  }
+  50% {
+    background-image: url("./bg16.jpg");
+  }
+  50% {
+    background-image: url("./bg17.jpg");
+  }
+  50% {
+    background-image: url("./bg18.jpg");
+  }
+  50% {
+    background-image: url("./bg19.jpg");
+  }
+  50% {
+    background-image: url("./bg20.jpg");
+  }
+  50% {
+    background-image: url("./bg21.jpg");
+  }
+  50% {
+    background-image: url("./bg22.jpg");
+  }
+  50% {
+    background-image: url("./bg23.jpg");
+  }
+  50% {
+    background-image: url("./bg24.jpg");
+  }
+  50% {
+    background-image: url("./bg25.jpg");
+  }
+  50% {
+    background-image: url("./bg26.jpg");
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  width: 400px;
+  margin: auto;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 2rem;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
 /*=============== BASE ===============*/
 * {
   box-sizing: border-box;
